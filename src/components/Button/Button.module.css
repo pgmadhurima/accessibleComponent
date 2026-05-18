@@ -1,0 +1,69 @@
+.button {
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0.5rem 0.875rem;
+  font-weight: 600;
+}
+.primary {
+  background: #2563eb;
+  color: #fff;
+}
+.secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+.ghost {
+  background: transparent;
+  color: #111827;
+  border-color: #e5e7eb;
+}
+.danger {
+  background: #dc2626;
+  color: #fff;
+}
+.sm {
+  font-size: 0.875rem;
+}
+.md {
+  font-size: 1rem;
+}
+.lg {
+  font-size: 1.125rem;
+  padding: 0.75rem 1rem;
+}
+.fullWidth {
+  width: 100%;
+}
+.loading {
+  opacity: 0.8;
+}
+.spinner {
+  margin-right: 0.5rem;
+  display: inline-flex;
+}
+.spinnerIcon {
+  width: 1em;
+  height: 1em;
+  animation: spin 1s linear infinite;
+}
+.icon {
+  display: inline-flex;
+  margin: 0 0.25rem;
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
